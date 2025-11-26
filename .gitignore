@@ -1,0 +1,12 @@
+# Code Composer Studio build artifacts
+/Debug/
+/Release/
+/.settings/
+/.metadata/
+/.apt_generated/
+*.launch
+*.log
+*.out
+*.map
+*.o
+*.d
